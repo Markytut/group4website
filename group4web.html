@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Galaxy Portfolio</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      background: rgba(0, 0, 0, 0.65);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 30px #00ffc3;
+    }
+
+    h1, h2 {
+      color: #80ffea;
+      text-shadow: 0 0 10px #00ffc3;
+    }
+
+    p.intro {
+      font-size: 1.2em;
+      color: #e0f7fa;
+      margin-bottom: 30px;
+      text-shadow: 0 0 5px #222;
+    }
+    
+    .group-photo {
+      width: 80%;
+      max-width: 700px;
+      height: auto;
+      border-radius: 20px;
+      margin: 20px auto;
+      display: block;
+      border: 4px solid #00ffc3;
+      box-shadow: 0 0 30px #00ffc3, 0 0 60px #7f00ff, 0 0 90px #00ffc3;
+      animation: neon-glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes neon-glow {
+      0% {
+        box-shadow: 0 0 15px #00ffc3, 0 0 30px #7f00ff, 0 0 45px #00ffc3;
+      }
+      100% {
+        box-shadow: 0 0 25px #7f00ff, 0 0 50px #00ffc3, 0 0 75px #7f00ff;
+      }
+    }
+
+    .section-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid transparent;
+      border-image: linear-gradient(45deg, #00ffc3, #7f00ff, #00ffc3);
+      border-image-slice: 1;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 0 20px #00ffc377;
+      transition: transform 0.3s ease;
+    }
+
+    .section-box:hover {
+      transform: scale(1.03);
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+      text-align: left;
+      max-width: 400px;
+      margin: 0 auto;
+      color: #ffffff;
+    }
+
+    a {
+      color: #00ffc3;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #ff66cc;
+      text-decoration: underline;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .member-card {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px;
+      border-radius: 12px;
+      border: 2px solid #7f00ff;
+      box-shadow: 0 0 15px #7f00ff99;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: left;
+    }
+
+    .member-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #00ffc3;
+      border-color: #00ffc3;
+    }
+
+    .member-name {
+      font-size: 1.2em;
+      color: #80ffea;
+      margin-bottom: 5px;
+    }
+
+    .member-role {
+      font-size: 1em;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .member-info ul {
+      padding-left: 20px;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome to GROUP 4 Portfolio</h1>
+    <h1>“Our Team Portfolio.”</h1>
+    <p class="intro">Hi there! We’re Group 4 a team of passionate learners. Explore our page to meet the members and discover what sets us apart!</p>
+
+    <div class="section-box">
+      <h2>📸 Our Group Picture</h2>
+      <!-- Replace the link below with your real image -->
+      <img src="US.jpg" alt="Group 4 Photo" class="group-photo">
+    </div>
+
+    <div class="section-box">
+      <h2>👩‍🚀 Meet My Team</h2>
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="member-name">CANIYA, ALLAN</div>
+          <div class="member-role">Team Leader</div>
+          <div class="member-info">
+            <ul>
+              <li>THE FUNNY ONE</li>
+              <li>PLAYING ONLINE GAMES</li>
+              <li>WATCHING ANIME</li>
+            <a href="https://www.facebook.com/share/17BqRxYCi1/" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">MANZANO, RHODGE</div>
+           <div class="member-role">Member</div>
+          <div class="member-role"></div>
+          <div class="member-info">
+            <ul>
+              <li>PLAYING ONLINE GAMES </li>
+              <li>PLAYING BASKETBALL</li>
+              <li>WATCHING ANIME</li>
+             <a href="https://www.facebook.com/rhodge.manzano" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">MANZANO, JEAMMY</div>
+          <div class="member-role">Member</div>
+          <div class="member-role"></div>
+          <div class="member-info">
+            <ul>
+              <li>PLAYING ONLINE GAMES</li>
+              <li>LOVES RIDING</li>
+              <li>LOVES WATCHING SERIES/MOVIES</li>
+              <a href="https://www.facebook.com/share/16nQp1xaxU/" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+          
+        <div class="member-card">
+          <div class="member-name">LEYBAG, JABEZ DENNIZ EZEKIEL</div>
+          <div class="member-role">Member</div>
+          <div class="member-role"></div>
+          <div class="member-info">
+            <ul>
+              <li>BEST DRIVER</li>
+              <li>PLAYING ONLINE GAMES</li>
+              <li>MECHANIC</li>
+               <a href="https://www.facebook.com/share/1D6DYX3jt7/" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+       
+        <div class="member-card">
+          <div class="member-name">ECOLIN, CHRISTIAN</div>
+          <div class="member-role">Member</div>
+          <div class="member-role"></div>
+          <div class="member-info">
+            <ul>
+              <li>PLAYING MOTORCYCLES</li>
+              <li>LOVES RIDING</li>
+              <li>BUY AND SELLS</li>
+              <a href="https://www.facebook.com/share/1Hoq92t8fp/" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+         <div class="member-card">
+          <div class="member-name">CALPITO, JOHN VINCENT</div>
+          <div class="member-role">Member</div>
+          <div class="member-role"></div>
+          <div class="member-info">
+            <ul>
+              <li>PLAYING ONLINE GAMES</li>
+              <li>PLAYING BASKETBALL</li>
+              <li>LOVE PETS</li>
+              <a href="https://www.facebook.com/johnvincent.calpito.50" target="_blank">FACEBOOK</a> – </p>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="section-box">
+      <h2>🚀 A Website That Keeps us Bonded</h2>
+      <p>Our favorite website is <a href="https://discord.com" target="_blank">DISCORD</a>.</p>
+    </div>
+  </div>
+
+</body>
+</html>
